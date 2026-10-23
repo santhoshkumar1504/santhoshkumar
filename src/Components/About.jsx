@@ -32,10 +32,8 @@ const About = () => {
       <div className='about-container'>
         <h2 className='text-center head mb-2'>About</h2>
         <p className='text-justify mx-3 px-3 para'>
-          Hi, I'm <span className='highlight'>Santhoshkumar</span>, a passionate and aspiring Full Stack Developer currently pursuing my <span className='highlight'>Master of Computer Applications (M.C.A.)</span> at Alagappa University.
+          Hi, I'm<span className='highlight'>Santhoshkumar</span>, a passionate Full Stack Developer with a <span className='highlight'>Master of Computer Applications (MCA) degree</span> from Alagappa University. I enjoy designing and developing modern, responsive, and user-friendly web applications that combine creative design with efficient functionality.
           I specialize in building beautiful, responsive, and user-friendly web applications. With a strong foundation in <span className='highlight'>HTML5, CSS3, JavaScript, React JS, Python, Django, Node.js, Express.js, MongoDB and SQL</span>, I enjoy turning ideas into interactive and scalable digital experiences. I'm also proficient in modern frameworks and tools like <span className='highlight'>Bootstrap 5</span>, which help me streamline development and ensure responsive, cross-platform compatibility.
-          <br /><br />
-          Currently, I’m sharpening my skills as a <span className='highlight'>Software Development Intern at Visval Career Solutions Private Limited</span>, where I contribute to real-world projects and gain valuable hands-on experience in developing scalable and innovative web solutions.
           <br /><br />
           I’m always eager to learn new technologies, solve challenging problems, and contribute to impactful projects. My goal is to grow as a full-stack developer, continuously improve my skills, and build meaningful digital experiences that make a positive impact.
         </p>
